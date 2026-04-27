@@ -1,0 +1,4 @@
+crime_keyword,post_timestamp,location,sentiment_score
+theft,2024-01-01,London,0.2
+robbery,2024-01-02,Manchester,-0.5
+assault,2024-01-03,Birmingham,0.1
